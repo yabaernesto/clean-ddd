@@ -1,0 +1,30 @@
+# Design de Software
+
+Design de Software é diferente de Arquitetura de Software. Clean Architecture e DDD são coisas que não têm relação nenhuma, podemos ter um ser ter o outro.
+
+## DDD
+
+DDD é um **Design de Software** é uma metodologia para converter um problema real em software, que ensina como se deve correlacionar os problemas que se tem na hora de desenvolver um software (como se vai lidar com a necessidade do cliente e traduzir para uma linguagem de domínio).
+
+DDD (Domain-Driven Design / Design Dirigido a Domínios): é uma metodologia para Design de Software.
+É uma forma de manter uma comunicação clara e padronizada entre todas as partes do desenvolvimento de um software.
+
+### Domínio
+
+Domínio: Área de entendimento:
+
+1. Domain Experts (Experts de Domínio):
+
+- Sáo ás pessoas que entendem a fundo a problemática que se está resolvendo no software. São pessoas que estão no dia-a-dia lidando com as situações a qual se está a criar o software para auxiliar.
+- Conversas com o/s Experts (entender o problema)
+
+2. Linguagem ubíqua:
+
+- É uma linguagem universal, em que todas ás pessoas envolvidas na construção do software com a resolução do problema consigam conversar por igual.
+
+- Agregados
+- Values Objects
+- Eventos de domínio
+- Subdomínios (Bounded Contexts)
+- Entidades
+- Casos de uso
