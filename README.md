@@ -13,14 +13,14 @@ DDD (Domain-Driven Design / Design Dirigido a Domínios): é uma metodologia par
 
 Domínio: Área de entendimento:
 
-1. Domain Experts (Experts de Domínio):
+### Domain Experts (Experts de Domínio):
 
-- Sáo ás pessoas que entendem a fundo a problemática que se está resolvendo no software. São pessoas que estão no dia-a-dia lidando com as situações a qual se está a criar o software para auxiliar.
-- Conversas com o/s Experts (entender o problema)
+1.  Sáo ás pessoas que entendem a fundo a problemática que se está resolvendo no software. São pessoas que estão no dia-a-dia lidando com as situações a qual se está a criar o software para auxiliar.
+2.  Conversas com o/s Experts (entender o problema)
 
-2. Linguagem ubíqua:
+### Linguagem ubíqua:
 
-- É uma linguagem universal, em que todas ás pessoas envolvidas na construção do software com a resolução do problema consigam conversar por igual.
+1.  É uma linguagem universal, em que todas ás pessoas envolvidas na construção do software com a resolução do problema consigam conversar por igual.
 
 - Agregados
 - Values Objects

@@ -1,5 +1,7 @@
 import { Answer } from "../entities/answer";
 
+import type { AnswersRepository } from "../repositories/answers-repository";
+
 interface AnswerQuestionUseCaseRequest {
   instructorId: string;
   questionId: string;
@@ -7,8 +9,20 @@ interface AnswerQuestionUseCaseRequest {
 }
 
 export class AnswerQuestionUseCase {
-  execute({ instructorId, questionId, content }: AnswerQuestionUseCaseRequest) {
-    const answer = new Answer(content);
+  constructor(private answersRepository: AnswersRepository) {}
+
+  async execute({
+    instructorId,
+    questionId,
+    content,
+  }: AnswerQuestionUseCaseRequest) {
+    const answer = new Answer({
+      content,
+      authorId: instructorId,
+      questionId,
+    });
+
+    await this.answersRepository.create(answer);
 
     return answer;
   }
