@@ -23,7 +23,7 @@ Domínio: Área de entendimento:
 1.  É uma linguagem universal, em que todas ás pessoas envolvidas na construção do software com a resolução do problema consigam conversar por igual.
 
 - Agregados
-- Values Objects
+- Values Objects (propriedades das entidades que possuem regras de negócios associadas a essas entidades: formatações, validações, etc...)
 - Eventos de domínio
 - Subdomínios (Bounded Contexts)
 - Entidades
