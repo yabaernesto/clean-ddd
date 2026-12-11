@@ -1,5 +1,6 @@
 import type { Slug } from "./values-objects/slug";
 import { Entity } from "../../core/entities/entity";
+import type { Optional } from "../../core/types/optional";
 import type { UniqueEntityId } from "../../core/entities/unique-entity-id";
 
 interface QuestionProps {
@@ -12,4 +13,19 @@ interface QuestionProps {
   updatedAt?: Date;
 }
 
-export class Question extends Entity<QuestionProps> {}
+export class Question extends Entity<QuestionProps> {
+  static create(
+    props: Optional<QuestionProps, "createdAt">,
+    id?: UniqueEntityId,
+  ) {
+    const question = new Question(
+      {
+        ...props,
+        createdAt: new Date(),
+      },
+      id,
+    );
+
+    return question;
+  }
+}
