@@ -1,9 +1,10 @@
 import dayjs from "dayjs";
 
+import { Entity } from "@/core/entities/entity";
+import type { Optional } from "@/core/types/optional";
+import { UniqueEntityId } from "@/core/entities/unique-entity-id";
+
 import { Slug } from "./values-objects/slug";
-import { Entity } from "../../core/entities/entity";
-import type { Optional } from "../../core/types/optional";
-import { UniqueEntityId } from "../../core/entities/unique-entity-id";
 
 interface QuestionProps {
   authorId: UniqueEntityId;

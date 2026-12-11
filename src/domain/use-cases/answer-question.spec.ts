@@ -1,5 +1,3 @@
-import { it, expect } from "vitest";
-
 import type { Answer } from "../entities/answer";
 import { AnswerQuestionUseCase } from "./answer-question";
 import { AnswersRepository } from "../repositories/answers-repository";
