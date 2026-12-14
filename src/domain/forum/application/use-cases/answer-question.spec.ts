@@ -1,5 +1,5 @@
-import type { Answer } from "../entities/answer";
 import { AnswerQuestionUseCase } from "./answer-question";
+import type { Answer } from "../../enterprise/entities/answer";
 import { AnswersRepository } from "../repositories/answers-repository";
 
 const fakeAnswersRepository: AnswersRepository = {
