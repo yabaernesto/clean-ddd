@@ -10,7 +10,7 @@ let inMemoryQuestionsRepository: InMemoryQuestionsRepository;
 let inMemoryAnswersRepository: InMemoryAnswersRepository;
 let sut: ChooseQuestionBestAnswerUseCase;
 
-describe("Choose Question Best Answer ", () => {
+describe("Choose Question Best Answer", () => {
   beforeEach(() => {
     inMemoryQuestionsRepository = new InMemoryQuestionsRepository();
     inMemoryAnswersRepository = new InMemoryAnswersRepository();
